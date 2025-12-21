@@ -1,0 +1,308 @@
+Name:
+
+Date:
+
+Period:
+
+                    State Capitals Quiz (Form 12)
+
+1. What is the capital of Iowa?
+    A. Raleigh
+    B. Charleston
+    C. Des Moines
+    D. Lansing
+
+2. What is the capital of Kansas?
+    A. Montgomery
+    B. Topeka
+    C. Raleigh
+    D. Frankfort
+
+3. What is the capital of Minnesota?
+    A. Springfield
+    B. Pierre
+    C. Saint Paul
+    D. Little Rock
+
+4. What is the capital of Virginia?
+    A. Nashville
+    B. Honolulu
+    C. Pierre
+    D. Richmond
+
+5. What is the capital of Oklahoma?
+    A. Providence
+    B. Frankfort
+    C. Nashville
+    D. Oklahoma City
+
+6. What is the capital of Texas?
+    A. Indianapolis
+    B. Austin
+    C. Nashville
+    D. Providence
+
+7. What is the capital of Pennsylvania?
+    A. Harrisburg
+    B. Augusta
+    C. Phoenix
+    D. Annapolis
+
+8. What is the capital of Rhode Island?
+    A. Augusta
+    B. Providence
+    C. Frankfort
+    D. Montgomery
+
+9. What is the capital of Florida?
+    A. Austin
+    B. Tallahassee
+    C. Juneau
+    D. Harrisburg
+
+10. What is the capital of Wisconsin?
+    A. Raleigh
+    B. Madison
+    C. Atlanta
+    D. Frankfort
+
+11. What is the capital of New Hampshire?
+    A. Concord
+    B. Trenton
+    C. Nashville
+    D. Augusta
+
+12. What is the capital of Oregon?
+    A. Salem
+    B. Annapolis
+    C. Atlanta
+    D. Juneau
+
+13. What is the capital of Michigan?
+    A. Lansing
+    B. Salem
+    C. Lincoln
+    D. Concord
+
+14. What is the capital of Vermont?
+    A. Hartford
+    B. Denver
+    C. Montpelier
+    D. Albany
+
+15. What is the capital of West Virginia?
+    A. Frankfort
+    B. Charleston
+    C. Phoenix
+    D. Hartford
+
+16. What is the capital of North Dakota?
+    A. Richmond
+    B. Montpelier
+    C. Bismarck
+    D. Concord
+
+17. What is the capital of Nevada?
+    A. Richmond
+    B. Columbus
+    C. Carson City
+    D. Trenton
+
+18. What is the capital of Utah?
+    A. Augusta
+    B. Salt Lake City
+    C. Albany
+    D. Phoenix
+
+19. What is the capital of Maine?
+    A. Juneau
+    B. Pierre
+    C. Augusta
+    D. Columbia
+
+20. What is the capital of Arizona?
+    A. Lansing
+    B. Phoenix
+    C. Juneau
+    D. Hartford
+
+21. What is the capital of Arkansas?
+    A. Indianapolis
+    B. Boise
+    C. Little Rock
+    D. Columbus
+
+22. What is the capital of Tennessee?
+    A. Jefferson City
+    B. Boston
+    C. Nashville
+    D. Little Rock
+
+23. What is the capital of Idaho?
+    A. Honolulu
+    B. Boise
+    C. Carson City
+    D. Des Moines
+
+24. What is the capital of Georgia?
+    A. Oklahoma City
+    B. Juneau
+    C. Pierre
+    D. Atlanta
+
+25. What is the capital of Indiana?
+    A. Concord
+    B. Pierre
+    C. Indianapolis
+    D. Santa Fe
+
+26. What is the capital of South Carolina?
+    A. Columbia
+    B. Oklahoma City
+    C. Helena
+    D. Augusta
+
+27. What is the capital of Washington?
+    A. Harrisburg
+    B. Hartford
+    C. Olympia
+    D. Bismarck
+
+28. What is the capital of South Dakota?
+    A. Pierre
+    B. Madison
+    C. Montpelier
+    D. Hartford
+
+29. What is the capital of Maryland?
+    A. Atlanta
+    B. Lincoln
+    C. Montpelier
+    D. Annapolis
+
+30. What is the capital of Delaware?
+    A. Pierre
+    B. Dover
+    C. Montgomery
+    D. Columbia
+
+31. What is the capital of Nebraska?
+    A. Lincoln
+    B. Phoenix
+    C. Indianapolis
+    D. Denver
+
+32. What is the capital of Wyoming?
+    A. Salem
+    B. Charleston
+    C. Cheyenne
+    D. Oklahoma City
+
+33. What is the capital of Kentucky?
+    A. Lincoln
+    B. Topeka
+    C. Frankfort
+    D. Oklahoma City
+
+34. What is the capital of Hawaii?
+    A. Honolulu
+    B. Springfield
+    C. Jackson
+    D. Atlanta
+
+35. What is the capital of Ohio?
+    A. Columbus
+    B. Boston
+    C. Saint Paul
+    D. Jackson
+
+36. What is the capital of Illinois?
+    A. Salem
+    B. Springfield
+    C. Charleston
+    D. Montgomery
+
+37. What is the capital of North Carolina?
+    A. Topeka
+    B. Raleigh
+    C. Atlanta
+    D. Salem
+
+38. What is the capital of New Jersey?
+    A. Olympia
+    B. Trenton
+    C. Boise
+    D. Providence
+
+39. What is the capital of Colorado?
+    A. Columbus
+    B. Providence
+    C. Montpelier
+    D. Denver
+
+40. What is the capital of Alabama?
+    A. Madison
+    B. Salt Lake City
+    C. Montpelier
+    D. Montgomery
+
+41. What is the capital of New York?
+    A. Dover
+    B. Phoenix
+    C. Albany
+    D. Jackson
+
+42. What is the capital of Massachusetts?
+    A. Boston
+    B. Augusta
+    C. Dover
+    D. Little Rock
+
+43. What is the capital of Montana?
+    A. Honolulu
+    B. Annapolis
+    C. Helena
+    D. Nashville
+
+44. What is the capital of Mississippi?
+    A. Indianapolis
+    B. Jackson
+    C. Lincoln
+    D. Cheyenne
+
+45. What is the capital of California?
+    A. Boise
+    B. Indianapolis
+    C. Topeka
+    D. Sacramento
+
+46. What is the capital of Missouri?
+    A. Charleston
+    B. Salem
+    C. Jefferson City
+    D. Saint Paul
+
+47. What is the capital of New Mexico?
+    A. Santa Fe
+    B. Jackson
+    C. Boise
+    D. Columbia
+
+48. What is the capital of Louisiana?
+    A. Jackson
+    B. Juneau
+    C. Albany
+    D. Baton Rouge
+
+49. What is the capital of Alaska?
+    A. Atlanta
+    B. Boise
+    C. Montpelier
+    D. Juneau
+
+50. What is the capital of Connecticut?
+    A. Helena
+    B. Frankfort
+    C. Albany
+    D. Hartford
+
